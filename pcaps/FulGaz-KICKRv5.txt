@@ -1,0 +1,858 @@
+
+6 4.042474 6: client -> server
+mesgId: Discover Services (0x01)
+seqNum: 1
+mesgLen: 0
+
+8 4.046647 134: server -> client
+mesgId: Discover Services (0x01)
+seqNum: 1
+respCode: Success Request
+mesgLen: 128
+svcUUID: 0000180a-0000-1000-8000-00805f9b34fb (Device Information)
+svcUUID: a026ee01-0a7d-4ab3-97fa-f1500f9feb8b (Wahoo GEM Module Firmware Update Service)
+svcUUID: a026ee03-0a7d-4ab3-97fa-f1500f9feb8b (???)
+svcUUID: 00001818-0000-1000-8000-00805f9b34fb (Cycling Power Service)
+svcUUID: 00001826-0000-1000-8000-00805f9b34fb (Fitness Machine Service)
+svcUUID: 0000181c-0000-1000-8000-00805f9b34fb (User Data)
+svcUUID: a026ee0b-0a7d-4ab3-97fa-f1500f9feb8b (Wahoo Fitness Machine Service)
+svcUUID: a026ee06-0a7d-4ab3-97fa-f1500f9feb8b (???)
+
+10 4.049278 22: client -> server
+mesgId: Discover Characteristics (0x02)
+seqNum: 2
+mesgLen: 16
+svcUUID: 00001826-0000-1000-8000-00805f9b34fb (Fitness Machine Service)
+
+svcUUID: 00001826-0000-1000-8000-00805f9b34fb (Fitness Machine Service)
+12 4.054235 141: server -> client
+mesgId: Discover Characteristics (0x02)
+seqNum: 2
+respCode: Success Request
+mesgLen: 135
+charUUID: 00002acc-0000-1000-8000-00805f9b34fb (Fitness Machine Feature) [READ]
+charUUID: 00002ad3-0000-1000-8000-00805f9b34fb (Training Status) [READ,NOTIFY]
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point) [WRITE,NOTIFY]
+charUUID: 00002ada-0000-1000-8000-00805f9b34fb (Fitness Machine Status) [NOTIFY]
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data) [NOTIFY]
+charUUID: 00002ad6-0000-1000-8000-00805f9b34fb (Supported Resistance Level Range) [READ]
+charUUID: 00002ad8-0000-1000-8000-00805f9b34fb (Supported Power Range) [READ]
+
+14 4.055434 23: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 3
+mesgLen: 17
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x00 (Request Control)
+
+16 4.062130 23: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 4
+mesgLen: 17
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x07 (Start or Resume)
+
+16 4.062130 25: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 5
+mesgLen: 19
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x04 (Set Target Resistance)
+targetResistance: 0
+
+16 4.062130 23: client -> server
+mesgId: Enable Characteristic Notifications (0x05)
+seqNum: 6
+mesgLen: 17
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+enable: 1
+
+17 4.063020 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 3
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+20 4.072739 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 4
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+23 4.077567 22: server -> client
+mesgId: Enable Characteristic Notifications (0x05)
+seqNum: 6
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+
+26 4.080316 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 5
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+29 4.769957 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 0
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+32 5.769952 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 1
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+35 6.770060 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 2
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+38 7.769945 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 3
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+41 8.770082 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 4
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+44 9.770024 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 5
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+47 10.770097 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 6
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+50 11.770164 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 7
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+53 12.770107 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 8
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+56 13.770315 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 9
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+59 14.770096 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 10
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+62 15.770174 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 11
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+65 16.770305 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 12
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+68 17.770259 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 13
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+71 18.770406 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 14
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+74 19.770358 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 15
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+77 20.770418 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 16
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+80 21.770559 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 17
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+83 22.770577 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 18
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+86 23.770432 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 19
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+89 24.770427 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 20
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+92 25.770526 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 21
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+95 26.770676 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 22
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+98 27.770652 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 23
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+101 28.770612 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 24
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+104 29.770715 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 25
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+107 30.770708 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 26
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+110 31.770821 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 27
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+113 32.770776 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 28
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+116 33.770730 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 29
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+119 34.770919 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 30
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+122 35.770997 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 31
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+125 36.770964 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 32
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+128 37.771040 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 33
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+131 38.771017 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 34
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+134 39.771176 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 35
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+137 40.771226 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 36
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+140 41.771290 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 37
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+143 42.771131 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 38
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+146 43.771058 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 39
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+149 44.771247 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 40
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+152 45.771187 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 41
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+154 46.668667 23: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 7
+mesgLen: 17
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x00 (Request Control)
+
+156 46.675364 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 8
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00330
+cw: 0.330 [kg/m]
+
+157 46.675988 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 7
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+160 46.683130 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 8
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+163 46.771103 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 42
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+166 47.771179 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 43
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+169 48.771504 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 44
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+172 49.771477 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 45
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+175 50.771307 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 46
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+178 51.771379 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 47
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+181 52.771449 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 48
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+184 53.771381 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 49
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+187 54.771585 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 50
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+190 55.771649 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 51
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+193 56.771478 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 52
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+196 57.771551 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 53
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+199 58.771549 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 54
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+202 59.771668 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 55
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+205 60.771635 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 56
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+208 61.771829 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 57
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+211 62.771990 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 58
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+214 63.771723 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 59
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+217 64.771801 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 60
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+220 65.771819 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 61
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+223 66.771788 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 62
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+226 67.771958 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 63
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 0.000 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+229 68.772057 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 64
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 4.220 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+232 69.772095 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 65
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 7.600 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+235 70.772025 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 66
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 6.990 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+238 71.772219 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 67
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 6.350 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+241 72.772201 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 68
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 5.610 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+244 73.772275 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 69
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 5.610 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+247 74.772083 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 70
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 4.710 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+250 75.772454 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 71
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 4.710 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]
+
+253 76.771921 30: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 72
+mesgLen: 24
+charUUID: 00002ad2-0000-1000-8000-00805f9b34fb (Indoor Bike Data)
+flags: 0x0044
+instSpeed: 3.620 [kph]
+instCadence: 0 [rpm]
+instPower: 0 [W]

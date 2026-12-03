@@ -1,0 +1,1999 @@
+
+3242 63.910987 23: client -> server
+mesgId: Enable Characteristic Notifications (0x05)
+seqNum: 0
+mesgLen: 17
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+enable: 1
+
+3244 63.919064 22: server -> client
+mesgId: Enable Characteristic Notifications (0x05)
+seqNum: 0
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+
+3263 64.231674 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 0
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3278 64.605229 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 1
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3280 64.613085 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 1
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3285 65.231907 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 1
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3289 65.704721 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 2
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3291 65.712585 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 2
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3296 66.232022 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 2
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3301 66.907697 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 3
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3303 66.915623 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 3
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3306 67.232067 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 3
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3315 68.038034 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 4
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3317 68.045896 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 4
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3322 68.232044 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 4
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3352 69.171205 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 5
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3354 69.179067 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 5
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3357 69.232072 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 5
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3394 70.232180 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 6
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3399 70.405179 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 6
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3401 70.412993 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 6
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3405 71.232145 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 7
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3409 71.504741 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 7
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3411 71.512177 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 7
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3422 72.232251 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 8
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3427 72.604524 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 8
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3429 72.612432 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 8
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3432 73.232327 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 9
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3438 73.704636 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 9
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3440 73.712513 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 9
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3444 74.231892 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 10
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3449 74.804741 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 10
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3451 74.812727 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 10
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3456 75.232245 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 11
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3460 75.871257 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 11
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3462 75.879045 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 11
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3470 76.232359 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 12
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3475 76.938148 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 12
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3477 76.946044 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 12
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3480 77.232556 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 13
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3486 78.004814 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 13
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3488 78.012690 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 13
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3492 78.232131 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 14
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3499 79.071142 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 14
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3501 79.079087 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 14
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3504 79.232443 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 15
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3527 80.104458 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 15
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3529 80.112321 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 15
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3532 80.232053 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 16
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3538 81.205196 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 16
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3540 81.212738 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 16
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3543 81.232453 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 17
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3583 82.232533 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 18
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3592 82.336038 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 17
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3594 82.343897 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 17
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3610 83.232600 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 19
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3613 83.371072 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 18
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3615 83.379006 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 18
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3626 84.232680 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 20
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3629 84.405510 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 19
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3631 84.413495 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 19
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3645 85.232630 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 21
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3648 85.437820 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 20
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3650 85.445692 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 20
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3664 86.232649 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 22
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3668 86.471047 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 21
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3670 86.478935 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 21
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3680 87.232717 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 23
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3697 87.604581 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 22
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3699 87.614086 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 22
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3712 88.232675 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 24
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3718 88.871247 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 23
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3720 88.879054 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 23
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3724 89.232776 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 25
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3729 89.937915 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 24
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+3732 89.945791 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 24
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+3736 90.232852 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 26
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+3739 91.232719 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 27
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+4819 91.882130 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 25
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+4821 91.890043 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 25
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+4870 92.232860 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 28
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+4891 93.072035 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 26
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+4894 93.079779 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 26
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+4898 93.232935 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 29
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+4920 94.233010 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 30
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+4923 94.273306 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 27
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+4926 94.281217 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 27
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+5002 95.233026 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 31
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+5019 95.505538 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 28
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+5022 95.514100 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 28
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+5054 96.233555 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 32
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+5092 96.720958 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 29
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+5094 96.728801 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 29
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+5504 97.233096 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 33
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+5525 97.872162 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 30
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+5527 97.880755 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 30
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+5540 98.232973 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 34
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+5592 99.090963 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 31
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+5595 99.098845 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 31
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+5745 99.233072 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 35
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+6397 100.233138 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 36
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+6400 100.239371 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 32
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+6402 100.249498 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 32
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+6608 101.233123 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 37
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+6858 101.440318 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 33
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+6860 101.448290 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 33
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+6886 102.233131 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 38
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+6897 102.605889 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 34
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+6902 102.614285 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 34
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+6947 103.233265 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 39
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+7272 103.773752 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 35
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+7274 103.781653 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 35
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+7292 104.233184 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 40
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+7340 104.974536 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 36
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+7342 104.982498 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 36
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+7354 105.233280 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 41
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+7757 106.233363 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 42
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+7778 107.233433 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 43
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+7791 107.341365 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 37
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+7793 107.348870 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 37
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+7814 108.233373 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 44
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+7837 109.233365 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 45
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+7881 110.233517 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 46
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+7920 111.233471 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 47
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8100 111.482617 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 38
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+8102 111.490400 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 38
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+8157 112.233439 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 48
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8192 113.233569 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 49
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8226 114.233552 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 50
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8248 115.233610 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 51
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8251 115.273869 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 39
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+8253 115.281629 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 39
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+8303 116.233689 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 52
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8340 117.233763 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 53
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8367 118.233703 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 54
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8385 119.060359 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 40
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+8387 119.068322 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 40
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+8395 119.233783 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 55
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8417 120.233850 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 56
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8442 121.233797 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 57
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8483 122.233869 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 58
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8496 122.876201 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 41
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+8498 122.883855 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 41
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+8508 123.233938 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 59
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8533 124.234017 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 60
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8560 125.233956 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 61
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8582 126.233953 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 62
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8597 126.774730 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 42
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+8599 126.782593 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 42
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+8621 127.233960 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 63
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8663 128.234041 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 64
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8707 129.234043 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 65
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8744 130.174302 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 43
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+8746 130.182078 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 43
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+8752 130.234186 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 66
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8775 131.234256 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 67
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8806 132.234144 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 68
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8829 133.234198 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 69
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8834 133.542273 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 44
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+8836 133.550208 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 44
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+8855 134.234342 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 70
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8876 135.234269 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 71
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8906 136.234327 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 72
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1041.812 [Nm] (wheel)
+wheelRevolData: 1989869568 [revol], 4.347 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8919 136.874566 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 45
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+8921 136.882496 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 45
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+8928 137.234456 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 73
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 35 [W]
+accumTorque: 1049.562 [Nm] (wheel)
+wheelRevolData: 3839688704 [revol], 4.348 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8956 138.234213 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 74
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 7 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 3998613504 [revol], 4.349 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8976 139.234318 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 75
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 4185128960 [revol], 4.349 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+8995 140.234517 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 76
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 4185128960 [revol], 4.349 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9001 140.241224 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 46
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+9003 140.249034 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 46
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+9020 141.234453 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 77
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 116195328 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9071 142.234528 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 78
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 116195328 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9093 143.234530 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 79
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9103 143.576198 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 47
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+9105 143.583897 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 47
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+9121 144.234545 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 80
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9150 145.234589 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 81
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9189 146.234691 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 82
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9209 146.974336 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 48
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+9211 146.982245 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 48
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+9220 147.234766 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 83
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9250 148.234701 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 84
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9284 149.234774 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 85
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9315 150.234846 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 86
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9321 150.340951 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 49
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+9323 150.348814 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 49
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+9347 151.234785 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 87
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9379 152.234829 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 88
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9418 153.234928 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 89
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9430 153.709171 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 50
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+9432 153.717262 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 50
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+9447 154.234937 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 90
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9478 155.234949 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 91
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9506 156.235022 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 92
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9572 157.141765 29: client -> server
+mesgId: Write Characteristic (0x04)
+seqNum: 51
+mesgLen: 23
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+opCode: 0x11 (Set Indoor Bike Simulation Parameters)
+windSpeed: 0.000 [mps]
+grade: 0.000 [%]
+crr: 0.00400
+cw: 0.510 [kg/m]
+
+9574 157.150060 22: server -> client
+mesgId: Write Characteristic (0x04)
+seqNum: 51
+respCode: Success Request
+mesgLen: 16
+charUUID: 00002ad9-0000-1000-8000-00805f9b34fb (Fitness Machine Control Point)
+
+9577 157.235097 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 93
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9597 158.234989 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 94
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9647 159.235034 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 95
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]
+
+9682 160.235176 38: server -> client
+mesgId: Unsolicited Characteristic Notification (0x06)
+seqNum: 96
+mesgLen: 32
+charUUID: 00002a63-0000-1000-8000-00805f9b34fb (Cycling Power Measurement)
+flags: 0x0034
+instPower: 0 [W]
+accumTorque: 1051.062 [Nm] (wheel)
+wheelRevolData: 421265408 [revol], 4.350 [s]
+crankRevolData: 46139 [revol], 4.503 [s]

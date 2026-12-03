@@ -1,0 +1,9 @@
+.cproject
+.project
+.settings/*
+dirconShark
+dirconShark.exe
+*.d
+*.o
+*.diff
+
